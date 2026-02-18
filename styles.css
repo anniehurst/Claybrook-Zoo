@@ -28,15 +28,23 @@ nav {
     color: black;
     background-color: yellow;
     width: 100vw;
-    height: 1em;
+    height: auto;
     grid-area: nav;
+}
+
+nav p {
+}
+
+#logo {
+    height: 2em;
+    width: auto;
 }
 
 main {
     color: white;
     background-color: darkblue;
     width: 75vw;
-    height: 5em;
+    height: auto;
     grid-area: main;
 }
 
@@ -44,7 +52,7 @@ aside {
     color: black;
     background-color: lightgreen;
     width: 25vw;
-    height: 5em;
+    height: auto;
     grid-area: aside;
 }
 
