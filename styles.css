@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    color: white;
+    background-color: blue;
+}
+
+nav {
+    color: black;
+    background-color: yellow;
+}
+
+main {
+    color: white;
+    background-color: darkblue;
+}
+
+aside {
+    color: black;
+    background-color: lightgreen;
+}
+
+footer {
+    color: white;
+    background-color: darkgreen;
+}
