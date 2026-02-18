@@ -3,27 +3,55 @@
     padding: 0;
 }
 
+body {
+    display: grid;
+    grid-template-columns: 20% 60% 20%;
+    grid-template-rows: auto;
+    grid-template-areas:
+        "header header header"
+        "nav nav nav"
+        "main main aside"
+        "footer footer footer"
+    ;
+}
+
 header {
     color: white;
     background-color: blue;
+    width: 100vw;
+    height: 2em;
+    padding: 20px;
+    grid-area: header;
 }
 
 nav {
     color: black;
     background-color: yellow;
+    width: 100vw;
+    height: 1em;
+    grid-area: nav;
 }
 
 main {
     color: white;
     background-color: darkblue;
+    width: 75vw;
+    height: 5em;
+    grid-area: main;
 }
 
 aside {
     color: black;
     background-color: lightgreen;
+    width: 25vw;
+    height: 5em;
+    grid-area: aside;
 }
 
 footer {
     color: white;
     background-color: darkgreen;
+    width: 100vw;
+    height: 2em;
+    grid-area: footer;
 }
